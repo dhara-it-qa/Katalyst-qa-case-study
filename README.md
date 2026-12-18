@@ -11,6 +11,22 @@ focusing on manual testing, automation testing,
 data management, database migration, API validation
 and backend system testing.
 
+
+
+## Professional QA Case Study Documentation
+
+| Documentation | Core Competencies |
+|---|---|
+| [Manual QA Testing](manual-testing.md) | Functional, smoke, regression and end-to-end testing |
+| [Selenium Java Automation](selenium-automation.md) | Selenium, Java, TestNG, POM, framework maintenance |
+| [ReadyAPI and REST API Testing](api-testing.md) | REST API, JSON, authentication, API-to-UI validation |
+| [Database Migration and SQL Testing](database-migration-testing.md) | Oracle, SQL, data integrity, source-to-target validation |
+| [Python and Linux Automation](python-linux-automation.md) | Python scripting, Linux, cron jobs, email notifications |
+| [Large-Volume Data Processing](load-testing.md) | 10,000-record processing, data indexing and insertion |
+| [GitLab and CI/CD](gitlab-cicd.md) | Version control, regression execution, CI/CD knowledge |
+| [Testing Challenges](testing-challenges.md) | Root cause analysis, technical troubleshooting, defect investigation |
+
+
 ## Business Domain
 
 - Enterprise Data Management
